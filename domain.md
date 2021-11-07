@@ -21,6 +21,7 @@
      * LogIn Member의 workspace 전체 조회 [GET: /workspaces]
      * Workspace의 상세정보 조회 [GET: /workspaces/{workspaceId}]
   * workspace 초대 [POST: /workspaces/{workspaceId}/invite]
+     * workspace Board 권한도 가지고 있음.
 
 * Board 기능
   * Board 생성 [POST: /boards]
@@ -29,6 +30,8 @@
   * Board 삭제 [DELETE: /boards/{boardId}]
   * Board 조회 [GET: /boards][GET: /boards/{boardId}]
     * 해당 Board 내의 List, Card 조회
+  * Board 초대 [POST: /boards/{boardId}/invite]
+    * workspace의 권한은 없고, Board안에서만 List, Card 기능 가능
 
 * List 기능
   * List 생성 [POST: /lists]
