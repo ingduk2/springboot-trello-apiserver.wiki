@@ -5,7 +5,7 @@
 * Member 기능
   * Member SignUp
   * Member SignIn
-  * Member 조회(Invite용)
+  * Member 조회 및 검색(Invite용)
 
 * Workspace 기능
   * workspace 생성
