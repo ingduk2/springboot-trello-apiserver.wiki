@@ -43,6 +43,7 @@
 * Card 기능
   * Card 생성 [POST: /cards]
   * Card 수정 [PUT: /cards/{cardId}]
+    * 순서변경 [PATCH: /cards/{cardId}]
   * Card 삭제 [DELETE: /cards/{cardId}]
   * Card 조회 [GET: /cards/{cardId}]
   * Card 좋아요 기능 [POST: /cards/{cardId}/like]
